@@ -13,16 +13,17 @@
   --text: #1F2937;              /* gri închis, nu negru pur */
   --text-slab: #4B5563;         /* texte secundare, încă lizibile */
 
-  /* Culoarea principală: albastru de încredere, ales de Simona pentru încredere și siguranță (titluri, bara de progres, butoanele importante) */
-  --principal: #1E4E8C;
+  /* Culoarea principală: albastru de încredere, ales de Simona pentru încredere și siguranță (titluri, bara de progres, butoanele importante).
+     Mai viu decât varianta inițială, ca la Mimo, dar tot albastru — nu schimbăm identitatea culorii. */
+  --principal: #1D5FE0;
   --principal-text: #FFFFFF;    /* text pe butonul principal */
-  --principal-moale: #E2EBF6;   /* fundal discret, cu text închis deasupra */
+  --principal-moale: #DCE8FB;   /* fundal discret, cu text închis deasupra */
 
-  /* Accent cald: chihlimbar (felicitări, pași făcuți, butonul „Continuă”) */
-  --cald: #F59E0B;
-  --cald-text: #1F2937;         /* text pe chihlimbar: mereu închis, niciodată alb */
-  --cald-moale: #FEF1CF;        /* fundal discret pentru felicitări */
-  --cald-contur: #B45309;       /* marginea elementelor chihlimbar */
+  /* Accent cald: roșu (felicitări, pași făcuți, butonul „Continuă”) — mai deschis și mai viu */
+  --cald: #FF5243;
+  --cald-text: #1F2937;         /* text pe roșu: închis, fiindcă roșul e acum deschis */
+  --cald-moale: #FEE2E2;        /* fundal discret pentru felicitări */
+  --cald-contur: #7F1D1D;       /* marginea elementelor roșii */
 
   /* Linii și margini */
   --contur: #6B7280;            /* margini de butoane și câmpuri (contrast cel puțin 3) */
@@ -33,15 +34,30 @@
   --eroare-fundal: #FDEEEC;
   --eroare-contur: #C0392B;
 
+  /* „Cuvinte de știut”: cartelă galbenă, ca o notă evidențiată, text negru — la fel în lumină și în întuneric */
+  --glosar-fundal: #FEF3C7;
+  --glosar-text: #000000;
+
+  /* Simi, soarele: galben, la fel în lumină și în întuneric */
+  --soare: #FFC107;
+  --soare-contur: #B45309;
+  --soare-text: #3B2300;
+
   --focus: #1F2937;             /* conturul când navighezi cu tastatura */
   --umbra: rgba(31, 41, 55, .10);
+  /* Butonul „Înapoi”: plin cu verde (ca la mașină — înainte roșu, înapoi verde) */
+  --verde: #15803D;
+  --verde-text: #FFFFFF;        /* text pe verde: alb, fiindcă verdele e destul de închis */
+  --verde-contur: #0E5C2D;      /* marginea și inelul de semnalizare, mai închise decât fundalul */
+  --principal-sombra: #123F8C;  /* marginea de jos a butoanelor, ca un buton apăsabil */
 }
 
-/* Traseul pentru adulți (18+ și 45+): accent mai liniștit */
+/* Traseul pentru adulți (18+ și 45+): tot roșu, dar o nuanță mai adâncă — mai deschis și mai viu decât înainte */
 body[data-traseu="adult"] {
-  --cald: #EBBB62;
-  --cald-moale: #FAF0DA;
-  --cald-contur: #96661A;
+  --cald: #D32F2F;
+  --cald-text: #FFFFFF;
+  --cald-moale: #FBD5D5;
+  --cald-contur: #601313;
 }
 
 /* Modul întunecat al telefonului (se aplică automat) */
@@ -51,13 +67,13 @@ body[data-traseu="adult"] {
     --suprafata: #18212D;
     --text: #F1F5F9;
     --text-slab: #B8C3D0;
-    --principal: #8FB6EC;
+    --principal: #6FA8F0;
     --principal-text: #0B1626;
     --principal-moale: #233450;
-    --cald: #F59E0B;
+    --cald: #F87171;
     --cald-text: #1F2937;
-    --cald-moale: #3A3220;
-    --cald-contur: #F5B94B;
+    --cald-moale: #3A2020;
+    --cald-contur: #FCA5A5;
     --contur: #94A3B8;
     --linie: #2D394A;
     --eroare-text: #FFB4AE;
@@ -65,10 +81,14 @@ body[data-traseu="adult"] {
     --eroare-contur: #E08A84;
     --focus: #F1F5F4;
     --umbra: rgba(0, 0, 0, .4);
+    --verde: #6FD08C;
+    --verde-text: #0F1520;
+    --verde-contur: #A8EFC2;
+    --principal-sombra: #3E6FAE;
   }
   body[data-traseu="adult"] {
-    --cald: #E3B25A;
-    --cald-moale: #353023;
-    --cald-contur: #E8C27A;
+    --cald: #F29494;
+    --cald-moale: #3A2A1A;
+    --cald-contur: #F2B2B2;
   }
 }
