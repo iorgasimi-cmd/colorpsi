@@ -53,7 +53,7 @@
       '<div class="rand"><button type="button" class="btn mic-btn" data-act="sunet.comuta">' + (C.sunet && C.sunet.oprit() ? "🔇 Pornesc sunetul" : "🔊 Opresc sunetul") + "</button></div></div>" : "";
 
     var bara = '<header class="bara">' +
-      (p.inapoi ? '<button type="button" class="btn mic-btn semn-inapoi" data-act="nav" data-arg="' + esc(p.inapoi) + '" aria-label="Înapoi">← Înapoi</button>' : '<span class="spatiu"></span>') +
+      (p.inapoi ? '<button type="button" class="btn mic-btn semn-inapoi" data-act="nav" data-arg="' + esc(p.inapoi) + '" aria-label="Înapoi">← Înapoi</button>' : '<a class="btn mic-btn" href="../" aria-label="Înapoi la colorpsi">← colorpsi</a>') +
       '<span class="nume-app">' + faro + "Orientare în carieră</span>" +
       '<span class="spatiu"></span></header>' + callout;
     radacina.innerHTML = bara +
