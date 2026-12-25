@@ -5,8 +5,8 @@
   "use strict";
   var C = g.Cariera, S = g.Stocare, esc = C.esc;
 
+  /* Copia asta trăiește pe colorpsi, doar pentru clienți adulți: fără opțiunea „Sub 18 ani”. */
   var VARSTE = [
-    { id: "sub18", t: "Sub 18 ani" },
     { id: "18-44", t: "18–44 de ani" },
     { id: "45+", t: "45 de ani sau mai mult" }
   ];
